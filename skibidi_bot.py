@@ -13,6 +13,10 @@ async def on_ready():
     print(f'We have logged in as {bot.user}')
 
 @bot.command()
+async def comandos(ctx):
+    await ctx.send("hola esta es la lista de comandos moneda hello plastico metales maderas vidrios heh mem")
+
+@bot.command()
 async def hello(ctx):
     await ctx.send(f'Hola, soy un bot {bot.user}!')
 
@@ -56,4 +60,4 @@ async def mem(ctx):
     # A continuación, podemos enviar este archivo como parámetro.
     await ctx.send(file=picture)
 
-bot.run("")
+bot.run("
